@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembaca KHS dan Manager Survei SATU USU</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="shell">
+        <header class="hero">
+            <h1>Pembaca KHS dan Manager Survei SATU USU</h1>
+        </header>
+
+        <main class="content">
+            <section class="status-panel" id="statusPanel">
+                <div class="status-copy">
+                    <span class="status-label" id="connectionLabel">Menunggu data</span>
+                    <strong id="surveyState">Belum ada data yang diterima</strong>
+                </div>
+                <div class="status-pill" id="surveyPill">Offline</div>
+            </section>
+
+            <section class="summary-grid" id="summaryGrid"></section>
+
+            <section class="card">
+                <div class="card-head">
+                    <h2>Daftar Mata Kuliah</h2>
+                    <span id="courseCount">0 matakuliah</span>
+                </div>
+                <div class="course-list" id="courseList"></div>
+            </section>
+
+            <section class="card muted-card">
+                <div class="card-head">
+                    <h2>Detail Akademik</h2>
+                </div>
+                <div class="detail-grid" id="academicGrid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
