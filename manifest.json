@@ -1,35 +1,37 @@
 {
-    "name": "KSH Reader & Survei Manager SATU USU",
-    "version": "0.0.5",
-    "description": "Ekstensi Google Chrome untuk membaca detail nilai KHS USU dan memanage survei",
-    "manifest_version": 3,
-    "permissions": [
-        "scripting",
-        "storage",
-        "tabs",
-        "activeTab"
-    ],
-    "host_permissions": [
-        "*://satu.usu.ac.id/*"
-    ],
-    "background": {
-        "service_worker": "scripts/background.js"
-    },
-    "content_scripts": [
-        {
-            "matches": ["*://satu.usu.ac.id/*"],
-            "js": ["scripts/content.js"],
-            "run_at": "document_start"
-        }
-    ],
-    "web_accessible_resources": [
-        {
-            "resources": ["scripts/survei.js", "scripts/apiSatuUsu.js"],
-            "matches": ["*://satu.usu.ac.id/*"]
-        }
-    ],
-    "action": {
-        "default_popup": "popup/popup.html",
-        "default_title": "Pembaca KHS dan Manager Survei SATU USU"
+  "name": "KHS Reader & Survei Manager SATU USU",
+  "short_name": "KHS SATU USU",
+  "version": "0.0.7",
+  "description": "Ekstensi Google Chrome untuk membaca detail nilai KHS USU dan memanage survei",
+  "author": "PencariKode",
+  "homepage_url": "https://github.com/PencariKode/KHSReader_SATU-USU",
+  "manifest_version": 3,
+  "permissions": ["scripting", "storage", "tabs", "activeTab"],
+  "host_permissions": ["*://satu.usu.ac.id/*"],
+  "background": {
+    "service_worker": "scripts/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://satu.usu.ac.id/*"],
+      "js": ["scripts/content.js"],
+      "run_at": "document_start"
     }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["scripts/apiSatuUsu.js"],
+      "matches": ["*://satu.usu.ac.id/*"]
+    }
+  ],
+  "icons": {
+    "16": "assets/icon16.png",
+    "32": "assets/icon32.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Pembaca KHS dan Manager Survei SATU USU"
+  }
 }
